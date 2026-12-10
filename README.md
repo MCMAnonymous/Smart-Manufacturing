@@ -206,13 +206,15 @@ Anonymous.
 ---
 
 # License
-The datasets and scripts are protected under the CC-SA 4.0 license.
+This dataset is distributed under the Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) licence.
 
-Copyright (c) 2026 XXX
+Copyright (c) 2026 Universidad Miguel Hernández de Elche
 
-The datasets used in the research presented in this article, and distributed as CC-SA 4.0, have been created using the 3D simulation solution Visual Components Premium 4.0 (Release 4.10). The simulations for generating the datasets have been done using the simulation models available in Visual Components´ electronic catalog, which simulate real equipment. Use of Visual Components 4.0 (Release 4.10) requires a valid license and acceptance of the EULA.
+The datasets used in the research presented in this article, and distributed as CC BY-SA 4.0, have been created using the 3D simulation solution Visual Components Premium 4.0 (Release 4.10). The simulations for generating the datasets have been done using the simulation models available in Visual Components´ electronic catalog (eCatalog), which simulate real-world equipment.
 
-VISUAL COMPONENTS OY SHALL IN NO EVENT BE LIABLE FOR THE USE OF THE DATASETS GENERATED WITH ITS SIMULATION SOLUTIONS AND SIMULATION MODELS AND THE RESULTS DERIVED THEREFROM.
+Visual Components software and the simulation models available through the Visual Components eCatalog are not distributed under the CC BY-SA 4.0 licence. Use of the Visual Components software and eCatalog content is subject to the applicable Visual Components licence terms, including the applicable End User License Agreement (EULA).
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, VISUAL COMPONENTS OY SHALL NOT BE LIABLE FOR THE USE OF THE DATASETS GENERATED WITH ITS SIMULATION SOLUTIONS AND SIMULATION MODELS OR FOR ANY RESULTS DERIVED THEREFROM.
 
 ---
 
